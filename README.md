@@ -58,37 +58,44 @@ Each lesson folder contains:
 - Assignment problems
 - Code solutions
 
-Example structure:
+Structure
+
 ```
 Java-Core-Master-Class
 │
 ├── README.md
 │
-├── Lesson01_Basics
+├── day01_Basics
 │   ├── examples
 │   ├── tasks
 │   └── solutions
 │
-├── Lesson02_UserInput_Scanner
+├── day02_UserInput_Scanner
 │   ├── examples
 │   ├── tasks
 │   └── solutions
 │
-├── Lesson03_Conditionals
+├── day03_Conditionals
 │   ├── examples
 │   ├── tasks
 │   └── solutions
 │
-├── Lesson04_Loops
+├── day04_Loops
 │   ├── examples
 │   ├── tasks
 │   └── solutions
 │
-├── Lesson05_Methods
+├── day05_Methods
 │
-├── Lesson06_Arrays
+├── day06_Arrays
 │
-├── Lesson07_OOP
+├── day07_OOP
+│
+├── day08_Inheritance_Polymorphism
+│
+├── day09_Encapsulation_Abstraction
+│
+├── day10_Exam_Tips
 │
 └── Projects
 ```
