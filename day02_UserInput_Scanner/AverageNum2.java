@@ -1,4 +1,4 @@
-package day02;
+package day02_UserInput_Scanner;
 
 import java.util.Scanner;
 

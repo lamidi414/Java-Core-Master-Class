@@ -1,4 +1,4 @@
-package day04;
+package day04_Loops;
 
 public class SwitchOperator1 {
   public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package day04.task;
+package day03_Conditionals;
 import java.util.Scanner;
 
 /*

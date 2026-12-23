@@ -1,4 +1,4 @@
-package day01;
+package day01_Basics;
 
 public class WelcomeMsg {
     //Creating main method

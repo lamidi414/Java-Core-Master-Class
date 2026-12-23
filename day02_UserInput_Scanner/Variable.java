@@ -1,4 +1,4 @@
-package day02;
+package day02_UserInput_Scanner;
 public class Variable {
   int instanceVariable = 3;  //Instance Variable
   

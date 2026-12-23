@@ -1,4 +1,4 @@
-package day07_OOP;
+package day07_Object_Oriented_Programming;
 
 public class Array {
 

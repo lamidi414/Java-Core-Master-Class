@@ -1,4 +1,4 @@
-package day05;
+package day04_Loops;
 
 public class DoWhile {
 

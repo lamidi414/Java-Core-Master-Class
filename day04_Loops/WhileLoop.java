@@ -1,5 +1,5 @@
 
-package day05;
+package day04_Loops;
 
 public class WhileLoop {
   public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package day03;
+package day02_UserInput_Scanner;
 
 public class Operators {
   public static void main(String[] args) {

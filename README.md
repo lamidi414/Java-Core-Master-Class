@@ -89,7 +89,7 @@ Java-Core-Master-Class
 │
 ├── day06_Arrays
 │
-├── day07_OOP
+├── day07_Object_Oriented_Programming
 │
 ├── day08_Inheritance_Polymorphism
 │
@@ -97,9 +97,8 @@ Java-Core-Master-Class
 │
 ├── day10_Exam_Tips
 │
-└── Projects
+└── Expected_Exams_Questions
 ```
-
 
 ---
 
@@ -121,7 +120,7 @@ Students should follow this workflow:
 2️⃣ Study the provided example  
 3️⃣ Attempt the task independently  
 4️⃣ Test your solution  
-5️⃣ Review the solution provided in the repository  
+5️⃣ Review the solution provided in the repository
 
 ---
 
@@ -137,6 +136,7 @@ To run the Java programs in this repository you need:
   - VS Code
 
 ---
+
 ## Course Roadmap
 
 Day 01 – Java Basics  
@@ -149,7 +149,7 @@ Day 07 – OOPS Basics
 Day 08 – Inheritance & Polymorphism  
 Day 09 – Encapsulation & Abstraction  
 Day 10 – Exam Tips with Q&A Session
-  
+
 ---
 
 # Contribution
@@ -174,4 +174,5 @@ This repository is intended for educational purposes as part of the Java Core Ma
 Students are encouraged to study, practice, and experiment with the code examples.
 
 ## License
+
 This repository is licensed under the [MIT License](LICENSE).

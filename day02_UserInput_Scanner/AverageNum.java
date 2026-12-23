@@ -1,4 +1,4 @@
-package day02;
+package day02_UserInput_Scanner;
 /*
   A program to Calculate Average Number 
   from 1 to 5;
